@@ -6,6 +6,7 @@ import { FaqSection } from "@/components/sections/FaqSection";
 import { FluencySection } from "@/components/sections/FluencySection";
 import { Games } from "@/components/sections/Games";
 import { Hero } from "@/components/sections/Hero";
+import { InstagramFeed } from "@/components/sections/InstagramFeed";
 import { Journey } from "@/components/sections/Journey";
 import { Pillars } from "@/components/sections/Pillars";
 import { Team } from "@/components/sections/Team";
@@ -34,6 +35,7 @@ export default function Home() {
       <SectionWave from="mint" to="white" seed={7} />
       <Games />
       <FaqSection />
+      <InstagramFeed />
     </>
   );
 }

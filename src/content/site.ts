@@ -26,7 +26,7 @@ export const site = {
     phone: "+55 (83) 3216-7926",
     email: null as string | null, // PENDENTE: e-mail oficial
     whatsapp: null as string | null, // PENDENTE: WhatsApp oficial
-    instagram: { handle: "@flua.ufpb", url: "https://www.instagram.com/flua.ufpb/" },
+    instagram: { handle: "@fluaufpb", url: "https://www.instagram.com/fluaufpb/" },
   },
 } as const;
 
@@ -177,6 +177,17 @@ export const ecossistema: {
       texto: "Nosso laboratório de estudos integrados em fluência: pesquisa, publicações e novas ferramentas.",
     },
   ],
+};
+
+/**
+ * Posts do Instagram mostrados no site pelo embed oficial (a imagem continua servida pelo Instagram).
+ * Para trocar, basta colar o código do post: instagram.com/p/<código>/. Escolha final com o FLUA Comunica.
+ */
+export const instagramFeed = {
+  eyebrow: "No Instagram",
+  title: "Acompanhe o dia a dia do FLUA.",
+  lead: "Encontros, bastidores da clínica e divulgação científica sobre fluência, toda semana.",
+  posts: ["DVjcoQgkhnr", "DhBR3WlFYiS", "Dey8bChhl8N"],
 };
 
 export const journey = {
