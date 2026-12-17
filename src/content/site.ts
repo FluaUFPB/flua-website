@@ -140,39 +140,46 @@ export const pillars = {
 export type EquipeId = "servico-escola" | "acolhe" | "comunica" | "lab";
 
 /**
- * Equipes do Ecossistema FLUA, formalizadas no Fluaday de 11/12/2026 (post do Instagram).
- * Só a descrição do FLUA Lab vem do post; as outras são provisórias, deduzidas pelo nome.
+ * Ecossistema FLUA, formalizado no Fluaday de 11/12/2026 (posts do Instagram): três projetos de extensão
+ * (Serviço Escola, Acolhe e Comunica) e o FLUA Lab, o laboratório. Estrutura confirmada pela equipe de dev
+ * em 17/12/2026; só a descrição do Lab vem do post, as outras são provisórias, deduzidas pelo nome.
  */
 export const ecossistema: {
   eyebrow: string;
   title: string;
   lead: string;
-  equipes: { id: EquipeId; nome: string; texto: string; pending?: boolean }[];
+  grupos: { extensao: string; laboratorio: string };
+  equipes: { id: EquipeId; nome: string; tipo: "extensao" | "laboratorio"; texto: string; pending?: boolean }[];
 } = {
   eyebrow: "Ecossistema FLUA",
-  title: "Quatro equipes, um mesmo elo.",
-  lead: "Nos dez anos do projeto, os grupos que já existiam no dia a dia ganharam nome e estrutura.",
+  title: "O FLUA cresceu.",
+  lead: "Nos dez anos do projeto, os grupos que já existiam no dia a dia ganharam nome e estrutura: hoje são três projetos de extensão e um laboratório de estudos integrados em fluência.",
+  grupos: { extensao: "Projetos de extensão", laboratorio: "Laboratório" },
   equipes: [
     {
       id: "servico-escola",
+      tipo: "extensao",
       nome: "Serviço Escola FLUA",
       texto: "O atendimento na Clínica Escola: triagem, avaliação e terapia em fluência, com estudantes sob supervisão docente.",
       pending: true,
     },
     {
       id: "acolhe",
+      tipo: "extensao",
       nome: "FLUA Acolhe",
       texto: "Escuta e acolhimento de pacientes e famílias, com encontros e orientação ao longo do acompanhamento.",
       pending: true,
     },
     {
       id: "comunica",
+      tipo: "extensao",
       nome: "FLUA Comunica",
       texto: "Divulgação científica e comunicação do projeto: Instagram, site e materiais para o público.",
       pending: true,
     },
     {
       id: "lab",
+      tipo: "laboratorio",
       nome: "FLUA Lab",
       texto: "Nosso laboratório de estudos integrados em fluência: pesquisa, publicações e novas ferramentas.",
     },
