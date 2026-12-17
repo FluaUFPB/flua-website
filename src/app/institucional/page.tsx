@@ -10,7 +10,7 @@ import { Team } from "@/components/sections/Team";
 
 export const metadata: Metadata = {
   title: "Institucional",
-  description: "A história, as equipes, os pilares e as pessoas do FLUA, projeto de extensão em fluência da UFPB desde 2016.",
+  description: "A história, as equipes, os pilares e as pessoas do FLUA, ensino, pesquisa e extensão em fluência na UFPB desde 2016.",
 };
 
 export default function InstitucionalPage() {
@@ -19,7 +19,7 @@ export default function InstitucionalPage() {
       <PageHero
         eyebrow="Institucional"
         title="Dez anos cuidando da fala, juntos."
-        lead="Conheça a história, os pilares e as pessoas por trás do FLUA, o projeto de extensão, ensino e pesquisa em fluência da Universidade Federal da Paraíba."
+        lead="Conheça a história, as equipes, os pilares e as pessoas por trás do FLUA: três projetos de extensão e um laboratório de pesquisa em fluência da Universidade Federal da Paraíba."
       />
       <About />
       <History />

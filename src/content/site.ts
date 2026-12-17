@@ -15,7 +15,7 @@ export const site = {
   since: 2016,
   url: "https://flua.ufpb.br", // PENDENTE: domínio definitivo
   description:
-    "O FLUA é um projeto de extensão, ensino e pesquisa da UFPB dedicado à fluência da fala e à gagueira: informação confiável para famílias, formação para estudantes e ferramentas para fonoaudiólogos.",
+    "O FLUA reúne ensino, pesquisa e extensão da UFPB em fluência da fala e gagueira: informação confiável para famílias, formação para estudantes e ferramentas para fonoaudiólogos.",
   contact: {
     address: [
       "Clínica Escola de Fonoaudiologia",
@@ -41,7 +41,7 @@ export const nav = [
 export const areaProfissional = { label: "Área do fonoaudiólogo", href: "/area-do-fonoaudiologo" };
 
 export const hero = {
-  eyebrow: "Projeto de extensão · UFPB · desde 2016",
+  eyebrow: "Ensino · Pesquisa · Extensão · UFPB",
   /** Frase de abertura: entregável da equipe de dev, a validar com a Dra. Débora. */
   title: "Cada fala no seu tempo.",
   lead: "Ciência, acolhimento e formação em fluência. Um lugar para famílias entenderem a gagueira, para estudantes aprenderem com a UFPB e para fonoaudiólogos trabalharem melhor.",
@@ -99,7 +99,8 @@ export const about: { eyebrow: string; title: string; paragraphs: string[]; stat
   eyebrow: "O que é o FLUA",
   title: "Um elo entre universidade, famílias e profissionais.",
   paragraphs: [
-    "O FLUA é um projeto de extensão, ensino e pesquisa do Departamento de Fonoaudiologia da Universidade Federal da Paraíba. Desde 2016, oferece avaliação, diagnóstico, terapia e orientação para pessoas com distúrbios da fluência, como a gagueira.",
+    "O FLUA reúne ensino, pesquisa e extensão em fluência no Departamento de Fonoaudiologia da Universidade Federal da Paraíba. Desde 2016, oferece avaliação, diagnóstico, terapia e orientação para pessoas com distúrbios da fluência, como a gagueira.",
+    "Hoje o FLUA é um ecossistema: três projetos de extensão, o Serviço Escola FLUA, o FLUA Acolhe e o FLUA Comunica, e o FLUA Lab, nosso laboratório de estudos integrados em fluência.",
     "Ao mesmo tempo, forma estudantes de Fonoaudiologia na prática clínica e na pesquisa, conectando o que se aprende em sala com o cuidado de pessoas reais.",
   ],
   stats: [
@@ -317,7 +318,7 @@ export const faq: { eyebrow: string; title: string; items: Faq[] } = {
   items: [
     {
       q: "O que é o FLUA?",
-      a: "É um projeto de extensão, ensino e pesquisa do Departamento de Fonoaudiologia da UFPB, dedicado aos distúrbios da fluência, como a gagueira. Atua desde 2016 na Clínica Escola de Fonoaudiologia, em João Pessoa.",
+      a: "É um ecossistema de ensino, pesquisa e extensão do Departamento de Fonoaudiologia da UFPB, dedicado aos distúrbios da fluência, como a gagueira. Reúne três projetos de extensão (Serviço Escola FLUA, FLUA Acolhe e FLUA Comunica) e o FLUA Lab, e atua desde 2016 na Clínica Escola de Fonoaudiologia, em João Pessoa.",
     },
     {
       q: "O que é gagueira?",

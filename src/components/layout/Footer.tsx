@@ -36,7 +36,7 @@ export function Footer() {
             <Halo />
             <Logo tone="white" className="h-auto w-56" />
             <p className="mt-6 max-w-sm leading-relaxed font-light text-white/85">
-              Projeto de extensão, ensino e pesquisa do {site.department.split(" · ")[0]} da{" "}
+              Ensino, pesquisa e extensão em fluência no {site.department.split(" · ")[0]} da{" "}
               {site.institution}.
             </p>
           </div>

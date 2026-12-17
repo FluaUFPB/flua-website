@@ -3,7 +3,7 @@ import { ComingSoon } from "@/components/sections/ComingSoon";
 
 export const metadata: Metadata = {
   title: "Cursos",
-  description: "Cursos e formação em fluência oferecidos pelo FLUA, projeto de extensão da UFPB.",
+  description: "Cursos e formação em fluência oferecidos pelo FLUA, ensino, pesquisa e extensão em fluência na UFPB.",
 };
 
 export default function CursosPage() {
